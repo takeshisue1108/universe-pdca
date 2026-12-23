@@ -1,19 +1,19 @@
-# Universe PDCA — 宇宙全史と意識の研究
+# Universe PDCA — Cosmic History and Consciousness
 
-## 研究目標
+## Research goal
 
-全宇宙の意識が、宇宙の歴史の初めから終わりまでを理解すること。全ての素粒子の動きと、もし存在するならその意図を理解することを究極の目標とする。
+Our ultimate goal is for all consciousness in the universe to understand its entire history, from beginning to end: the motion of every elementary particle and, if any such intentions exist, their intentions.
 
-## 研究方法
+## Research approach
 
-- PDCA に加え、新しい突破口を探索する。
-- 原典を調査し、人文学の論証と科学的モデルを区別して形式化する。
-- Lean 4 などの証明支援系と再現可能な数値実験によって検証する。
-- 過去の復元、未来の予測、主観的体験・意図を区別する。
-- 不可能性の分析を、よりよい観測方法・記録・計算の設計へつなげる。
+- Follow a Plan–Do–Check–Act cycle and actively seek new breakthroughs.
+- Consult primary sources and formalize philosophical arguments separately from scientific models.
+- Use proof assistants such as Lean 4 and reproducible numerical experiments to verify claims.
+- Distinguish reconstruction of the past, prediction of the future, subjective experience, and intention.
+- Turn analyses of impossibility into practical designs for better observations, records, and computation.
 
-## 公開内容
+## Public archive
 
-日次の研究報告と再現用コードを順次掲載する。有限模型での結果は実宇宙への適用を意味せず、仮説と確立された結果を明確に区別する。
+This repository will contain daily research reports and reproducible code. Results established in finite models do not automatically apply to the physical universe. The reports distinguish established results, inferences, hypotheses, and open questions.
 
-本プロジェクトは AI 支援による探索的研究であり、査読済み論文ではない。
+This is exploratory, AI-assisted research, not peer-reviewed scholarship.
