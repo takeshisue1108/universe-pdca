@@ -1,0 +1,65 @@
+'Readings.strict' does not depend on any axioms
+'Readings.hidden' does not depend on any axioms
+'Readings.branch' does not depend on any axioms
+'Readings.feedback' does not depend on any axioms
+rule90 1 4096
+rule90 3 256
+side 4047 4047 73 73 2676
+degrees [(1, 3931), (64, 63), (2, 52), (73, 1)]
+queries 48 [(30, 2), (30, 3), (30, 4), (30, 5), (31, 2), (31, 3), (31, 4), (31, 5), (32, 2), (32, 3), (32, 4), (32, 5), (33, 2), (33, 3), (33, 4), (33, 5)]
+by a 30 2
+by b 30
+B collisions Counter({0: 4017, 1: 15, 2: 12, 3: 3})
+lower, colors 2 29
+lower, colors 3 30
+lookup entries 8140
+[0, 171, 282, 189, 54] 0.155475
+clique 28
+clique 29
+relabel [(32, 4), (33, 3), (30, 4), (30, 5), (31, 2), (33, 5), (31, 4), (31, 5), (32, 2), (31, 3), (30, 2), (32, 5), (33, 2), (30, 3), (33, 4), (32, 3)] [0, 160, 282, 200, 54] 5889/40000 0.147225
+triple-majority 0.045076038336
+address flip 0.1 wrong address 0.3439
+address flip 0.028 wrong address 0.10738319334400004
+I,both,public 0 0 0 4 False
+I,both,public 0 0 1 4 False
+I,both,public 0 1 0 4 True
+I,both,public 0 1 1 4 False
+I,both,public 1 0 0 2 True
+I,both,public 1 0 1 2 True
+I,both,public 1 1 0 2 True
+I,both,public 1 1 1 2 True
+step checks 393216
+sites [9, 11, 12, 13, 14, 17, 22, 25, 30, 33, 38, 41, 46, 50, 51, 52, 53] fixed 33 adaptive choices [9, 11, 12, 13, 22, 25, 30, 33, 38, 50, 51, 52, 53]
+matched base 0.2179543 0.9168910 0.8374661 0.9088326
+matched random 0.2155514 0.9204748 0.8294410 0.9110165
+matched fixed 0.2144993 0.9212193 0.8257713 0.9111970
+matched adaptive 0.2136996 0.9205814 0.8234942 0.9110535
+new base 0.2184135 0.8879743 0.8302548 0.8894321
+new random 0.2171735 0.8843598 0.8268101 0.8861702
+new fixed 0.2172047 0.8841128 0.8273366 0.8851875
+new adaptive 0.2163043 0.8821473 0.8241607 0.8845453
+shift base 0.2184135 0.8879743 1.2848857 0.7146058
+shift random 0.2171735 0.8843598 1.2795053 0.7108128
+shift fixed 0.2172047 0.8841128 1.2793433 0.7088939
+shift adaptive 0.2163043 0.8821473 1.2756621 0.7089094
+Gaussian optimum 33 3.149307268946294
+growth 0.65 ordinary vs envelope (np.float64(0.9307753063031752), np.float64(2.3772952222079593)) (np.float64(0.9766785198572963), np.float64(3.4191348308072738))
+growth 0.85 ordinary vs envelope (np.float64(0.838315226131502), np.float64(2.3772952222079593)) (np.float64(0.9491696584180428), np.float64(3.4191348308072738))
+growth 1.1 ordinary vs envelope (np.float64(0.7089094435463759), np.float64(2.3772952222079593)) (np.float64(0.8806709466641367), np.float64(3.4191348308072738))
+growth 1.35 ordinary vs envelope (np.float64(0.5817639415088965), np.float64(2.3772952222079593)) (np.float64(0.7854633227443137), np.float64(3.4191348308072738))
+policy 0 0.5 next action error 0.5
+policy 1 0.1 next action error 0.18000000000000002
+policy 3 0.028 next action error 0.12240000000000001
+replicate 8 [0.21351438 0.78496662 0.21218747 0.78060296 0.21351746 0.78479207]
+replicate 9 [0.22066827 0.83167718 0.22004727 0.82946762 0.21980668 0.82883568]
+replicate 10 [0.22062374 0.82859905 0.22003967 0.82586389 0.22017827 0.82675529]
+replicate 11 [0.2095157  0.77222536 0.20939422 0.77291126 0.20937258 0.77186662]
+replicate 12 [0.21202311 0.77377121 0.21203481 0.77425535 0.21227328 0.77457226]
+replicate 13 [0.21865951 0.81428618 0.21872846 0.81470814 0.21808362 0.81262425]
+replicate 14 [0.21127443 0.71483469 0.20911721 0.70665002 0.21040459 0.71183177]
+replicate 15 [0.21651822 0.82089422 0.21746671 0.82416615 0.21613137 0.8190283 ]
+bank means [[0.21534967 0.79265681]
+ [0.21487698 0.79107818]
+ [0.21497098 0.79128828]]
+wins over random and fixed [[6 7]
+ [4 4]]

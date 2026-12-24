@@ -1,0 +1,50 @@
+Python 3.12.16
+2.3.5
+Lean (version 4.9.0, x86_64-unknown-linux-gnu, commit 8f9843a4a5fe, Release)
+'Dispatch.coloring' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Dispatch.clique' depends on axioms: [Classical.choice, propext, Quot.sound]
+'Dispatch.unlabelled' depends on axioms: [propext]
+'Dispatch.futureGap' does not depend on any axioms
+'Dispatch.contextual' depends on axioms: [propext]
+'Dispatch.strong' does not depend on any axioms
+'Dispatch.noPublic' does not depend on any axioms
+'Dispatch.fixedCriterion' depends on axioms: [propext]
+'Dispatch.notNecessary' does not depend on any axioms
+'Dispatch.table' depends on axioms: [Classical.choice, propext, Quot.sound]
+rule90 1 4096
+rule90 3 256
+side 4047 4047 73 73 2676
+degrees [(1, 3931), (64, 63), (2, 52), (73, 1)]
+queries 48 [(30, 2), (30, 3), (30, 4), (30, 5), (31, 2), (31, 3), (31, 4), (31, 5), (32, 2), (32, 3), (32, 4), (32, 5), (33, 2), (33, 3), (33, 4), (33, 5)]
+by a 30 2
+by b 30
+B collisions Counter({0: 4017, 1: 15, 2: 12, 3: 3})
+lower, colors 2 29
+lower, colors 3 30
+lookup entries 8140
+[0, 171, 282, 189, 54] 0.155475
+clique 28
+clique 29
+relabel [(32, 4), (33, 3), (30, 4), (30, 5), (31, 2), (33, 5), (31, 4), (31, 5), (32, 2), (31, 3), (30, 2), (32, 5), (33, 2), (30, 3), (33, 4), (32, 3)] [0, 160, 282, 200, 54] 5889/40000 0.147225
+triple-majority 0.045076038336
+sites [9, 11, 12, 13, 14, 17, 22, 25, 30, 33, 38, 41, 46, 50, 51, 52, 53] fixed 33 adaptive choices [9, 11, 12, 13, 22, 25, 30, 33, 38, 50, 51, 52, 53]
+matched base 0.2179543 0.9168910 0.8374661 0.9088326
+matched random 0.2155514 0.9204748 0.8294410 0.9110165
+matched fixed 0.2144993 0.9212193 0.8257713 0.9111970
+matched adaptive 0.2136996 0.9205814 0.8234942 0.9110535
+new base 0.2184135 0.8879743 0.8302548 0.8894321
+new random 0.2171735 0.8843598 0.8268101 0.8861702
+new fixed 0.2172047 0.8841128 0.8273366 0.8851875
+new adaptive 0.2163043 0.8821473 0.8241607 0.8845453
+shift base 0.2184135 0.8879743 1.2848857 0.7146058
+shift random 0.2171735 0.8843598 1.2795053 0.7108128
+shift fixed 0.2172047 0.8841128 1.2793433 0.7088939
+shift adaptive 0.2163043 0.8821473 1.2756621 0.7089094
+Gaussian optimum 33 3.149307268946294
+growth 0.65 ordinary vs envelope (np.float64(0.9307753063031752), np.float64(2.3772952222079593)) (np.float64(0.9766785198572963), np.float64(3.4191348308072738))
+growth 0.85 ordinary vs envelope (np.float64(0.838315226131502), np.float64(2.3772952222079593)) (np.float64(0.9491696584180428), np.float64(3.4191348308072738))
+growth 1.1 ordinary vs envelope (np.float64(0.7089094435463759), np.float64(2.3772952222079593)) (np.float64(0.8806709466641367), np.float64(3.4191348308072738))
+growth 1.35 ordinary vs envelope (np.float64(0.5817639415088965), np.float64(2.3772952222079593)) (np.float64(0.7854633227443137), np.float64(3.4191348308072738))
+policy 0 0.5 next action error 0.5
+policy 1 0.1 next action error 0.18000000000000002
+policy 3 0.028 next action error 0.12240000000000001

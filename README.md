@@ -14,6 +14,11 @@ Our ultimate goal is for all consciousness in the universe to understand its ent
 
 ## Public archive
 
-This repository will contain daily research reports and reproducible code. Results established in finite models do not automatically apply to the physical universe. The reports distinguish established results, inferences, hypotheses, and open questions.
+This repository contains daily research reports and reproducible code. Results established in finite models do not automatically apply to the physical universe. The reports distinguish established results, inferences, hypotheses, and open questions.
 
 This is exploratory, AI-assisted research, not peer-reviewed scholarship.
+
+## Start here
+
+- [22–23 December 2026 · Cycles 1–5](reports/2026-12-22-23/report.md)
+- [24 December 2026 · Cycles 6–7](reports/2026-12-24/report.md)
