@@ -22,3 +22,4 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
 - [22–23 December 2026 · Cycles 1–5](reports/2026-12-22-23/report.md)
 - [24 December 2026 · Cycles 6–7](reports/2026-12-24/report.md)
+- [25 December 2026 · What tells an independent witness from a good forger?](reports/2026-12-25/report.md)
