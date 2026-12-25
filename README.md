@@ -18,6 +18,10 @@ This repository contains daily research reports and reproducible code. Results e
 
 This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
+## Weekly, for general readers
+
+- [22–25 December 2026 · Missing lines and false witnesses](weekly/2026-12-25.md)
+
 ## Start here
 
 - [22–23 December 2026 · Cycles 1–5](reports/2026-12-22-23/report.md)
