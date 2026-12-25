@@ -28,4 +28,5 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
 Matter is not the whole history of the universe. [`meaning/`](meaning/) holds studies of how people have understood what acts leave between them, such as gifts, injuries and debts.
 
+- [25 December 2026 · Sentences that changed on the way: errors in translations, editions and e-texts of Kant, Hobbes, Nietzsche and Baudrillard](meaning/2026-12-25_changed-in-transmission/report.md)
 - [25 December 2026 · Gifts and injuries that cannot be returned: what did reading with Lean rediscover?](meaning/2026-12-25_gift-and-injury/report.md)
