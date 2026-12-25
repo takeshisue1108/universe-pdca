@@ -23,3 +23,9 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 - [22–23 December 2026 · Cycles 1–5](reports/2026-12-22-23/report.md)
 - [24 December 2026 · Cycles 6–7](reports/2026-12-24/report.md)
 - [25 December 2026 · What tells an independent witness from a good forger?](reports/2026-12-25/report.md)
+
+## Meaning
+
+Matter is not the whole history of the universe. [`meaning/`](meaning/) holds studies of how people have understood what acts leave between them, such as gifts, injuries and debts.
+
+- [25 December 2026 · Gifts and injuries that cannot be returned: what did reading with Lean rediscover?](meaning/2026-12-25_gift-and-injury/report.md)
