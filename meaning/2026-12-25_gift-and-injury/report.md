@@ -59,7 +59,7 @@ Matter is not the whole history of the universe. The project's goal includes, be
 ## Next
 
 1. **Measure the rate of rediscovery.** Fix the list of conclusions first and mix in false ones made by altering them. Let agents who do not know which is which look for earlier statements. If more are found for the genuine ones, the method reaches what people have come to know.
-2. **Why is forgiveness hateful?** In Hobbes a debtor who is forgiven is free, yet to the offender forgiveness is hateful. The passages read give no answer.
+2. **Why is forgiveness hateful?** In Hobbes a debtor who is forgiven is free, yet to the offender forgiveness is hateful. The passages read give no answer. (**Correction, 25 December 2026:** this was wrong. The same chapter 11 gives the answer a little later, "shame of receiving pardon"; see the [next report](../2026-12-25_changed-in-transmission/report.md).)
 3. **Bring in texts from outside Europe**, on Japanese *on* and *giri* and Chinese *bao*, and see whether conclusion 1 holds there.
 
 ## Checks
