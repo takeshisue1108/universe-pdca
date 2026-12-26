@@ -1,0 +1,22 @@
+loss, Brier, action rate, realized harm under complete protection (Fraction(2, 5), Fraction(1, 4), Fraction(1, 1), Fraction(0, 1)) (Fraction(13, 40), Fraction(3, 16), Fraction(1, 2), Fraction(1, 8)) (Fraction(1, 5), Fraction(0, 1), Fraction(1, 2), Fraction(0, 1))
+broad ranked external force 0 0 0 0 open open
+broad ranked external force 0 0 0 1 always always
+broad ranked external force 0 0 1 0 open open
+broad ranked external force 0 0 1 1 always always
+broad ranked external force 0 1 0 0 open open
+broad ranked external force 0 1 0 1 always open
+broad ranked external force 0 1 1 0 open open
+broad ranked external force 0 1 1 1 always open
+broad ranked external force 1 0 0 0 open open
+broad ranked external force 1 0 0 1 open open
+broad ranked external force 1 0 1 0 open open
+broad ranked external force 1 0 1 1 always always
+broad ranked external force 1 1 0 0 never never
+broad ranked external force 1 1 0 1 never never
+broad ranked external force 1 1 1 0 open open
+broad ranked external force 1 1 1 1 always open
+records, rival fits p, v, q*k inputs, v*k inputs 2 [True, True, True, True]
+records, rival fits p, v, q*k inputs, v*k inputs 8 [False, False, True, True]
+records, rival fits p, v, q*k inputs, v*k inputs 16 [False, False, False, True]
+tag error, claim, actual, gap, posterior confidence averaged 0 4/5 4/5 0 4/5
+tag error, claim, actual, gap, posterior confidence averaged 1/10 343/425 4/5 3/425 4/5

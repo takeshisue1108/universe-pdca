@@ -1,0 +1,12 @@
+worlds 4096 reports 16 one-look rank comparison, probability in percent
+columns copier K4 K16 unrestricted-best-response K2
+plain 42.018760 49.293504 55.786688 56.170112 45.044514
+rank-mix 46.646173 35.997285 26.492457 52.279886 42.217026
+rank-16 49.573589 34.875740 21.756952 57.349373 43.460375
+full-mixture 42.924324 36.457884 30.686166 46.345344 40.234765
+minimax 42.498176 42.498176 42.498176 42.498176 42.498176
+first 4 public records and best-response reports for rank mixture [(0, 1, 0.6978395528093719), (1, 3, 0.6978395528093726), (2, 0, 0.6978395528093725), (3, 0, 0.6978395528093726)]
+mean conditional rank law total variation for K1,K4,K16: [2.68231617e-16 1.58492863e-01 2.40502038e-01]
+finite rank-only K16 conditional Bayes risk 18.79562720460064
+max primal dual gap 8.326672684688674e-16
+continuous rank-only K16 Bayes risk 14.436179087875416

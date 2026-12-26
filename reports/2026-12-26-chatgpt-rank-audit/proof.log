@@ -1,0 +1,35 @@
+Z3 4.13.3
+copier lower bound transfers unsat
+averaged verdict is admissible unsat
+rank marginal preserves both risks unsat
+two-site private check ceiling unsat
+fair private check attains ceiling sat [q = 1/2, t = 1/2]
+concealed but deterministic and incomplete coverage sat [random = False,
+ commit_before = True,
+ positive_coverage = False,
+ hidden = True]
+random but disclosed before commitment sat [random = True,
+ commit_before = False,
+ positive_coverage = True,
+ hidden = False]
+unseen random time but one-site coverage sat [random = True,
+ commit_before = True,
+ positive_coverage = False,
+ hidden = True]
+reading (False, False, False) positive detection False
+reading (False, False, True) positive detection False
+reading (False, True, False) positive detection False
+reading (False, True, True) positive detection False
+reading (True, False, False) positive detection False
+reading (True, False, True) positive detection False
+reading (True, True, False) positive detection False
+reading (True, True, True) positive detection True
+hidden inspection does not entail detection sat [commit_before = False,
+ positive_detection = False,
+ positive_coverage = False,
+ informative = False,
+ hidden = True]
+hop error 1/100 ask 199/15000 parity 485199/12500000 missing request threshold 19553/372500 0.052491275167785234
+threshold equivalence unsat
+hop error 1/10 ask 19/150 parity 369/1250 missing request threshold 79/175 0.4514285714285714
+threshold equivalence unsat

@@ -1,0 +1,1 @@
+Run python proof.py with z3-solver==4.13.3.0; OPENBLAS_NUM_THREADS=1 python partial_list.py with Python 3.12, numpy 2.3.5, scipy 1.17.0. LP tolerances 1e-9; float certificate, not exact rational. Logs and source locations included. No collaborator code redistributed. No actual human or astronomical data inferred from probabilistic model.

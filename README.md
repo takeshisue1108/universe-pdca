@@ -28,9 +28,15 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 - [24 December 2026 · Cycles 6–7](reports/2026-12-24/report.md)
 - [25 December 2026 · What tells an independent witness from a good forger?](reports/2026-12-25/report.md)
 
+- [26 December 2026 · Four bounded continuations: compression, rank, access logs and independent records](reports/2026-12-26-chatgpt/report.md)
+
 ## Meaning
 
-Matter is not the whole history of the universe. [`meaning/`](meaning/) holds studies of how people have understood what acts leave between them, such as gifts, injuries and debts.
+Matter is not the whole history of the universe. [`meaning/`](meaning/) holds studies of how people have understood the world and their relationships, including gifts, injuries and debts, cosmological interpretations, historical evidence and textual transmission.
 
 - [25 December 2026 · Sentences that changed on the way: errors in translations, editions and e-texts of Kant, Hobbes, Nietzsche and Baudrillard](meaning/2026-12-25_changed-in-transmission/report.md)
 - [25 December 2026 · Gifts and injuries that cannot be returned: what did reading with Lean rediscover?](meaning/2026-12-25_gift-and-injury/report.md)
+- [26 December 2026 · One sky, different documentary roles](meaning/2026-12-26_sky-and-documentary-function/report.md)
+- [26 December 2026 · Concealed inspection and historical evidence](meaning/2026-12-26_concealment-and-evidence/report.md)
+- [26 December 2026 · Mars, publication ancestry and shared perceptual errors](meaning/2026-12-26_mars-lineage-and-perception/report.md)
+- [26 December 2026 · Textual lineage and unread records](meaning/2026-12-26_textual-lineage-and-unread-records/report.md)

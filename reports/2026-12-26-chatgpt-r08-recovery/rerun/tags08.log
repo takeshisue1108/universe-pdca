@@ -1,0 +1,36 @@
+refinement (0,) 28 4051
+refinement (0, 1) 12 8140
+clique 29
+raw labels 73
+states by prefix length [1, 2, 4, 2]
+states by prefix length [1, 2, 3, 2]
+states by prefix length [1, 2, 3, 2]
+states by prefix length [1, 2, 4, 2]
+site,minimum,options 2 3 4
+site,minimum,options 3 3 3
+site,minimum,options 4 3 3
+site,minimum,options 5 3 4
+joint (12, [((30, 6), (32, 1), (35, 2)), ((30, 6), (32, 1), (35, 2)), ((30, 6), (32, 1), (35, 2)), ((30, 6), (32, 1), (35, 2))])
+delay, first, last, uncovered pairs, earliest second reply 5 33 42 0 48
+delay, first, last, uncovered pairs, earliest second reply 6 35 41 0 53
+delay, first, last, uncovered pairs, earliest second reply 7 37 40 0 58
+delay, first, last, uncovered pairs, earliest second reply 8 39 39 24 63
+delay, first, last, uncovered pairs, earliest second reply 9 41 38 57 68
+cache access lag, pairs separable by live or replay at L=8 0 57
+cache access lag, pairs separable by live or replay at L=8 1 33
+cache access lag, pairs separable by live or replay at L=8 2 33
+cache access lag, pairs separable by live or replay at L=8 3 33
+queries by worlds Counter({'live': 66, 'summary': 48})
+prefetch lag 0 late pairs 0
+prefetch lag 1 late pairs 0
+prefetch lag 2 late pairs 0
+prefetch lag 3 late pairs 0
+prefetch lag 4 late pairs 0
+prefetch lag 5 late pairs 24
+masks [20, 48, 57, 21, 36, 37, 11, 23, 34, 46, 43, 26, 29, 45, 49, 61, 30, 51, 42, 53, 32, 38, 1, 18, 63, 6, 13, 41, 8, 52] min distances [5, 12]
+N, sender/own/repeat link/repeat history/new link/new history errors 8000 [   0 3990  424  263   31   65] [0.       0.49875  0.053    0.032875 0.003875 0.008125]
+new minus repeated history, paired 1.96SE -0.02475 0.003576715895842853
+tags counts,actual,claim,gap,1.96SE,bits 1.0 0.813 0.8119223153918396 -0.0010776846081605401 0.010328025955403924 0.8606166642497586
+tags counts,actual,claim,gap,1.96SE,bits 3.590777777777778 0.7866666666666666 0.9084232311995016 0.12175656453283489 0.012716229523174135 2.6348593276675505
+tags counts,actual,claim,gap,1.96SE,bits 1.7365555555555556 0.7836666666666666 0.857553223719188 0.07388655705252123 0.012044333518947518 1.5103159160029809
+tags counts,actual,claim,gap,1.96SE,bits 27.0 0.813 0.8841074074074073 0.0711074074074074 0.011009414498917557 12.183058808201096

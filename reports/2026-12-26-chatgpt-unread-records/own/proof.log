@@ -1,0 +1,22 @@
+Z3 4.13.3
+threshold equivalence unsat 
+shared-noise rho range unsat 
+unread expectation zero unsat 
+known B expected max unsat 
+reading map False False False common lineage forced False
+reading map False False True common lineage forced True
+reading map False True False common lineage forced False
+reading map False True True common lineage forced True
+reading map True False False common lineage forced False
+reading map True False True common lineage forced True
+reading map True True False common lineage forced True
+reading map True True True common lineage forced True
+shared error cannot force direct copying [coincident = False,
+ changed = True,
+ linked = True,
+ direct = False]
+known lineage without shared innovation [coincident = False,
+ changed = False,
+ linked = True,
+ direct = False]
+finite hypergeometric conditional count checks 1792

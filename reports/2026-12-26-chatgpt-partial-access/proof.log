@@ -1,0 +1,45 @@
+Z3 4.13.3
+conditional access threshold unsat
+given feasible copy probability, exact agreement unsat
+below threshold no per-entry agreement mimic unsat
+product extension unsat
+honest disagreement 8/25 required unlogged residual fraction 9/25
+log recall 0 collapse total access 9/25 0.36
+log recall 1/4 collapse total access 3/7 0.42857142857142855
+log recall 1/2 collapse total access 9/17 0.5294117647058824
+log recall 3/4 collapse total access 9/13 0.6923076923076923
+log recall 9/10 collapse total access 45/53 0.8490566037735849
+log recall 1 collapse total access 1 1.0
+total/read-log recall/residual read/n12 risk 1/8 0 0.125 0.33340860756288593
+total/read-log recall/residual read/n12 risk 1/8 1/2 0.06666666666666667 0.2976809343660316
+total/read-log recall/residual read/n12 risk 1/8 9/10 0.014084507042253521 0.2692581426283767
+total/read-log recall/residual read/n12 risk 1/2 0 0.5 0.5
+total/read-log recall/residual read/n12 risk 1/2 1/2 0.3333333333333333 0.4805640619307
+total/read-log recall/residual read/n12 risk 1/2 9/10 0.09090909090909091 0.3120294567901772
+total/read-log recall/residual read/n12 risk 3/4 0 0.75 0.5
+total/read-log recall/residual read/n12 risk 3/4 1/2 0.6 0.5
+total/read-log recall/residual read/n12 risk 3/4 9/10 0.23076923076923078 0.4065446059622497
+joint TV K3 1/2 0 0 0.0
+joint TV K3 1/2 1/2 17101/1000000 0.017101
+joint TV K3 3/4 1/2 0 0.0
+joint TV K3 3/4 9/10 49639653/1000000000 0.049639653
+independent modalities 1 readings each 9 risk 25066819/125000000 0.200534552
+independent modalities 3 readings each 3 risk 29449841/244140625 0.120626548736
+independent modalities 9 readings each 1 risk 2789770476259/48828125000000 0.05713449935378432
+independent modalities 1 readings each 99 risk 1250000000000000000000012120683381151544194446924788177811025020690893312093066704845823717975969/6250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 0.2
+common bias floor unsat
+independent truthful drawings but no line sat
+physical line without builder sat
+reported line need not prove perception (without fidelity premise) sat
+reading reporting_fidelity perception_veridical artificial_only False False False entails seen physical builder [False, False, False]
+reading reporting_fidelity perception_veridical artificial_only False False True entails seen physical builder [False, False, False]
+reading reporting_fidelity perception_veridical artificial_only False True False entails seen physical builder [False, False, False]
+reading reporting_fidelity perception_veridical artificial_only False True True entails seen physical builder [False, False, False]
+reading reporting_fidelity perception_veridical artificial_only True False False entails seen physical builder [True, False, False]
+reading reporting_fidelity perception_veridical artificial_only True False True entails seen physical builder [True, False, False]
+reading reporting_fidelity perception_veridical artificial_only True True False entails seen physical builder [True, True, False]
+reading reporting_fidelity perception_veridical artificial_only True True True entails seen physical builder [True, True, True]
+experiments8/9 n, Phison, Euphrates 39 19 24
+distance stratum Euphrates 4 / 5
+distance stratum Euphrates 13 / 15
+distance stratum Euphrates 7 / 19

@@ -1,0 +1,7 @@
+difference patterns (sites 2,3,4,5): {(1, 1, 1, 0): 1, (1, 0, 0, 0): 7, (0, 0, 0, 1): 7, (0, 1, 0, 0): 4, (0, 0, 1, 0): 4, (0, 1, 1, 1): 1}
+hops of the reply when only one useful site is asked: Counter({1: 16, 2: 8}) mean 1.3333333333333333
+worlds that need a summary: 48 distinct histories of 8188
+e 0.01: asking one site 1.33% | parity 3.88% | parity sent twice: wrong and unnoticed 0.15%, noticed clash 7.46% | asking twice, unnoticed 0.020%
+e 0.1: asking one site 12.67% | parity 29.52% | parity sent twice: wrong and unnoticed 8.71%, noticed clash 41.61% | asking twice, unnoticed 1.747%
+reply traffic in bit-hops per run: parity 4 always; asking 0.0078 on average, plus the question
+which arm changes: {(0, 1): 12, (1, 0): 12} -> keeping the two arms apart changes exactly one bit per pair, so it adds no protection
