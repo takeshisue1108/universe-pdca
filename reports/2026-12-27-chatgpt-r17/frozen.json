@@ -1,0 +1,45 @@
+{
+  "costs": [
+    0.2,
+    0.3,
+    0.45
+  ],
+  "fifth": [
+    0.147863,
+    0.147712
+  ],
+  "invisible": 500,
+  "leaks": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "old": [
+    0.15,
+    0.25
+  ],
+  "old_cal": 400,
+  "orig": [
+    900,
+    600
+  ],
+  "panels": [
+    [
+      0.15,
+      0.25
+    ],
+    [
+      0.32,
+      0.15
+    ]
+  ],
+  "refresh_cal": 100,
+  "s": [
+    0.62,
+    0.22
+  ],
+  "target": "Known survival rates. Compare pooling, raw date strata, old audit, refreshed audit, oracle. Old audit improves MAE over raw on stable data. Refreshed audit improves MAE over old under drift. Report same data with a zero-capture group. For forecasts report leakage, abstention, extra-read comparison, and cost thresholds.",
+  "trials": 3500
+}

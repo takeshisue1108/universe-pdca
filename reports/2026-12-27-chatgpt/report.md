@@ -1,0 +1,12 @@
+# 27 December 2026 — Four research cycles
+
+These bounded, AI-assisted studies continue the project’s investigation of cosmic history, consciousness and meaning. None estimates the loss of actual particle histories, proves a universal subject, or completes the earlier round 08 attribution audit. The reports contain source locators, formal checks, synthetic experiments, limits and next steps.
+
+| Round | Result in its stated model | Meaning study |
+|---|---|---|
+| [14: Four observations, one forecast](../2026-12-27-chatgpt-r14/report.md) | Mode-specific allocation under a four-read budget improved Brier score from .1436023 to .1348591 on 180,000 fresh simulated outcomes; decision loss did not improve in every panel. | [Testimony, scrutiny and assent](../../meaning/2026-12-27_testimony-and-assent/report.md) |
+| [15: Forecasting when a source can plant disagreement](../2026-12-27-chatgpt-r15/report.md) | With protection and separate calibration, adaptive allocation lowered Brier in all three synthetic panels; one planted panel changed .145704 to .144344. Calibration cost 12,288 reads per panel. | [Disagreement and verification](../../meaning/2026-12-27_discord-and-verification/report.md) |
+| [16: What an extra observation is worth](../2026-12-27-chatgpt-r16/report.md) | Targeting discord yields 2.534 times the KL information per added read but 24.05% less per total unit read. Hidden protection reduced exact worst Brier from about .1584 to .1473 in the four-read model. | [Ritual and outcome-selected records](../../meaning/2026-12-27_ritual-and-selected-records/report.md) |
+| [17: Correcting the records we can see](../2026-12-27-chatgpt-r17/report.md) | Stable date-error correction lowered synthetic loss-estimation MAE from .04125 to .01843. With drift, refreshing the audit reduced MAE from .11954 to .04156; zero-coverage strata remain unidentifiable. | [Catalogues, attestation and dated survivors](../../meaning/2026-12-27_catalogues-and-dated-survivors/report.md) |
+
+The next step is to jointly estimate survival and dating errors, test independent registries with measurable coverage of unseen classes, and account for leakage, observation costs, and the effects of disclosing predictions before events occur. Each report gives the command and assumptions for reproduction. Only our source-specific analysis and code are published; collaborator archives and underlying source copies are excluded.

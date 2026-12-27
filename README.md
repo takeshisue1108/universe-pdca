@@ -30,6 +30,8 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
 - [26 December 2026 · Four bounded continuations: compression, rank, access logs and independent records](reports/2026-12-26-chatgpt/report.md)
 
+- [27 December 2026 · Four cycles: allocation, planted disagreement, protection and incomplete records](reports/2026-12-27-chatgpt/report.md)
+
 ## Meaning
 
 Matter is not the whole history of the universe. [`meaning/`](meaning/) holds studies of how people have understood the world and their relationships, including gifts, injuries and debts, cosmological interpretations, historical evidence and textual transmission.
@@ -40,3 +42,7 @@ Matter is not the whole history of the universe. [`meaning/`](meaning/) holds st
 - [26 December 2026 · Concealed inspection and historical evidence](meaning/2026-12-26_concealment-and-evidence/report.md)
 - [26 December 2026 · Mars, publication ancestry and shared perceptual errors](meaning/2026-12-26_mars-lineage-and-perception/report.md)
 - [26 December 2026 · Textual lineage and unread records](meaning/2026-12-26_textual-lineage-and-unread-records/report.md)
+- [27 December 2026 · Testimony, scrutiny and assent](meaning/2026-12-27_testimony-and-assent/report.md)
+- [27 December 2026 · Disagreement and verification](meaning/2026-12-27_discord-and-verification/report.md)
+- [27 December 2026 · Ritual and outcome-selected records](meaning/2026-12-27_ritual-and-selected-records/report.md)
+- [27 December 2026 · Catalogues, attestation and dated survivors](meaning/2026-12-27_catalogues-and-dated-survivors/report.md)

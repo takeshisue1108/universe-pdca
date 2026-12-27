@@ -1,0 +1,29 @@
+seed 133605023940558647 trials per panel 3500
+date shifts [0.15, 0.25] truth 0.54 invisible extension 0.655
+pooled S=.5 bias -0.04 MAE 0.04
+raw bias 0.041246 MAE 0.041246
+old bias -0.001843 MAE 0.01843
+refresh bias -0.004851 MAE 0.029837
+oracle dates bias -0.000749 MAE 0.013194
+paired 2 1 -0.02281610914113421 0.0005704482331018087
+paired 3 2 0.011407049070777024 0.0009178151057490562
+date shifts [0.32, 0.15] truth 0.54 invisible extension 0.655
+pooled S=.5 bias -0.04 MAE 0.04
+raw bias 0.108867 MAE 0.108867
+old bias 0.119543 MAE 0.119543
+refresh bias -0.007671 MAE 0.041556
+oracle dates bias -0.000916 MAE 0.017609
+paired 2 1 0.010676153059270112 0.00029228477352008666
+paired 3 2 -0.07798730741870893 0.0012823424281261674
+forecast mode, no protection, abstain, hidden choice, leaked choices 0 0.15848692667760203 [0.13478413434991782, 0.17301869999999997, 0.23193960000000005, 0.3127149] 0 [1, 0, 1]
+leak 0 Brier/action 0.1472222 0.1762817 0.2398759 0.325127 break-even protection price at .01 Brier/unit vs fifth 1.06408
+leak 0.25 Brier/action 0.148777 0.1766896 0.240868 0.3266785 break-even protection price at .01 Brier/unit vs fifth 0.9086
+leak 0.5 Brier/action 0.1503317 0.1770975 0.24186 0.32823 break-even protection price at .01 Brier/unit vs fifth 0.75313
+leak 0.75 Brier/action 0.1518865 0.1775054 0.242852 0.3297815 break-even protection price at .01 Brier/unit vs fifth 0.59765
+leak 1 Brier/action 0.1534412 0.1779133 0.2438441 0.331333 break-even protection price at .01 Brier/unit vs fifth 0.44218
+forecast mode, no protection, abstain, hidden choice, leaked choices 1 0.15835057235031075 [0.1350720631304009, 0.17371170000000002, 0.2311836, 0.3125259] 0 [1, 0, 0]
+leak 0 Brier/action 0.1472842 0.1764203 0.2397247 0.3250892 break-even protection price at .01 Brier/unit vs fifth 1.04278
+leak 0.25 Brier/action 0.1488108 0.1767589 0.2407924 0.3266596 break-even protection price at .01 Brier/unit vs fifth 0.89012
+leak 0.5 Brier/action 0.1503373 0.1770975 0.24186 0.32823 break-even protection price at .01 Brier/unit vs fifth 0.73747
+leak 0.75 Brier/action 0.1518638 0.1774361 0.2429276 0.3298004 break-even protection price at .01 Brier/unit vs fifth 0.58482
+leak 1 Brier/action 0.1533903 0.1777747 0.2439953 0.3313708 break-even protection price at .01 Brier/unit vs fifth 0.43217

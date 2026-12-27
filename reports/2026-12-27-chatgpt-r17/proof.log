@@ -1,0 +1,9 @@
+False False False sat sat
+False False True sat unsat
+False True False unsat sat
+False True True unsat unsat
+True False False unsat sat
+True False True unsat unsat
+True True False unsat sat
+True True True unsat unsat
+4.13.3 30 solver checks

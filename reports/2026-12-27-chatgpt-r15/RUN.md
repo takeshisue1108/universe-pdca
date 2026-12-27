@@ -1,0 +1,2 @@
+# Reproduction
+Python standard library, plus z3-solver==4.13.3.0 for audit15.py. In an empty extracted directory run python3 discord.py test --seed 9917477013406815046 and python3 audit15.py. Compare stdout against test.log and proof.log. To regenerate commitment.json, run python3 discord.py freeze in an empty directory containing discord.py. Compare the resulting JSON byte for byte. calibration.log records the fit and independent exact baseline. Source locators are in meaning/sources.md.

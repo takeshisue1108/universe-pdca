@@ -1,0 +1,30 @@
+# Discord and the obligation to check
+
+27 December 2026. A comparison of Chrysostom and Qur’an 49:6.
+
+## D · Humanities use and reading map
+
+**Source.** In Homily 1 on Matthew, §§5–6, Chrysostom describes agreeing on chief matters, and treats apparent discord in small details as answering suspicion. The Greek at the end of PDF p. 2 has the conditional about enemies' belief, beginning Εἰ γὰρ πάντα συνεφώνησαν, and then the phrase ἡ δοκοῦσα ἐν μικροῖς εἶναι διαφωνία. The first concerns what enemies would believe under exact agreement. The second qualifies the discord as apparent and concerns suspicion. Section 5 already discusses the writers as not having met and §9 distinguishes speaking differently from speaking at variance. Within these inspected passages, a universal law that collaborators always agree exactly is absent. The weaker claim that collaborators remove discrepancies detectable by critics remains a possible repair. [Greek PG transcription, Homily 1 pp. 2–3](https://www.matia.gr/pisth/pdf/pg_migne/John_Chrysostom_PG_47-64/In_Matthaeum.pdf#page=2) · [Prevost translation, §§5–6, 9](https://www.newadvent.org/fathers/200101.htm)
+
+Qur'an 49:6 (Arabic and Khattab translation) addresses believers with a conditional call to verify news brought by a person characterized as fāsiq, linking it to avoiding ignorant harm and regret. It gives a reason to check before acting. Its duty to verify allows the item to be true. A rule that completion of a verification procedure guarantees truth is an analyst's strengthening. The two texts concern different communities, aims, and kinds of testimony. [Al-Hujurat 49:6](https://quran.com/49/6)
+
+**Reconstruction.** ExactAgreement, ApparentDiscord, CriticsSuspect and Colluded apply to a Gospel comparison. FlaggedMessenger, DutyToVerify and Checked apply to a received news case. ClaimTrue concerns content. We use a tagged finite Case type covering these two cases, with separate predicates for suspicion and obligation. The critics' conditional is reconstructed as ExactAgreement → CriticsSuspect. The Qur'anic imperative gives FlaggedMessenger → DutyToVerify in context. Neither connective makes the associated case historically true or false. An interpretation that treats the small variants as genuine incompatible factual statements would need same subject, time, and sense. The Greek qualification and the distinction in §9 argue against assuming that for each variant.
+
+**Analyst.** Across eight readings we vary Colluded → ExactAgreement, Checked → ClaimTrue, and a cross-author bridge that treats source independence alone as sufficient for truth. Every premise combination is satisfiable. No collusion is entailed in four of eight, precisely those adding the converse. Truth of the Gospel comparison is entailed in two, requiring both the converse and the bridge. Checked news entails truth in four, precisely those with the guarantee. The modal and normative claims remain about suspicion or duty in the weak version. For the baseline, collusion with small discrepancies and true news with a duty to verify each have a model. Using §5's no-meeting description as independent proof for §6 would bypass the proposed test.
+
+## C · Four audits
+
+1. **Logic.** Z3 4.13.3 ran 39 checks, six on the measurement model. When 0<m<1, discord lowers the posterior chance of a shared error exactly if g<.2688. Above this value it raises that chance. At equality it supplies no information about sharing. The Z3 reading map includes countermodels.
+2. **Fidelity.** Inspected Greek and English for the Homily, Arabic and English for the verse. A rhetorically strong evidential claim is stated. A universal converse is a strengthening. The Qur'anic norm motivates checking without specifying an acquisition mechanism.
+3. **Plausibility.** An immutable slot and stable error rates are required for identification. Historical critics may neither control the record nor observe the same variants. No independent reader has yet adjudicated these reconstructions.
+4. **Circularity and excess.** The triplets exclude outcome labels and test rows. Rates cannot be estimated from the first-pair disagreement alone. Removing the converse or truth bridge reopens the corresponding countermodels. The no-meeting claim was excluded from the proof premises.
+
+Imozuru v3.1.0 was checked against the public changelog. Gear 2 and two scholar searches ran. Both returned zero and CiNii lacked AppID. Web follow-up located the Greek conditional through the Prevost passage, compared the verse in Arabic and English, and followed Claude's citation to Liang, Mu and Syrgkanis, *Dynamic Information Acquisition*, abstract and Theorem 1. Their Gaussian model is different from our protected categorical repeat and our bounded test establishes no priority claim. Four texts were ingested and indexed. A later explicit Greek converse was not verified. [Imozuru](https://github.com/MaryCache/imozuru/blob/main/CHANGELOG.md) · [Liang et al.](https://arxiv.org/pdf/1703.06367v3)
+
+## B · Breakthrough exploration
+
+**Candidate connecting the two uses.** Compare a disputed slot with another that the source cannot anticipate or alter. The test compares two pairwise discord rates. Their gap mg detects selective perturbation in the stipulated mechanism and changes the optimal continuation. If all slots can be altered, the identification proof no longer applies. For documents, a candidate analogue is a prior, independent textual witness or a passage selected independently of the source's presentation, with source lineage recorded. The two authors give grounds to distinguish suspicion from verification. They do not supply the statistical bridge. The proposal tests provenance or exposure before crediting a signal. Historical intentions and truth require separate arguments.
+
+
+
+The linked [full research report](../../reports/2026-12-27-chatgpt-r15/report.md), [source record](../../reports/2026-12-27-chatgpt-r15/sources.md) and [formal audit](../../reports/2026-12-27-chatgpt-r15/audit15.py) preserve the wider assumptions and reproduction instructions.
