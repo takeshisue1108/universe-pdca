@@ -1,0 +1,9 @@
+False False False sat sat sat
+False False True sat sat unsat
+False True False sat unsat sat
+False True True sat unsat unsat
+True False False unsat sat sat
+True False True unsat sat unsat
+True True False unsat unsat sat
+True True True unsat unsat unsat
+4.13.3 39 checks

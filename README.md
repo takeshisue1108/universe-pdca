@@ -32,6 +32,8 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
 - [27 December 2026 · Four cycles: allocation, planted disagreement, protection and incomplete records](reports/2026-12-27-chatgpt/report.md)
 
+- [28 December 2026 · Four cycles: calibration, adaptive audits, forecast feedback and verified matches](reports/2026-12-28-chatgpt/report.md)
+
 ## Meaning
 
 Matter is not the whole history of the universe. [`meaning/`](meaning/) holds studies of how people have understood the world and their relationships, including gifts, injuries and debts, cosmological interpretations, historical evidence and textual transmission.
@@ -46,3 +48,8 @@ Matter is not the whole history of the universe. [`meaning/`](meaning/) holds st
 - [27 December 2026 · Disagreement and verification](meaning/2026-12-27_discord-and-verification/report.md)
 - [27 December 2026 · Ritual and outcome-selected records](meaning/2026-12-27_ritual-and-selected-records/report.md)
 - [27 December 2026 · Catalogues, attestation and dated survivors](meaning/2026-12-27_catalogues-and-dated-survivors/report.md)
+
+- [28 December 2026 · Temple and reading registers](meaning/2026-12-28_record-catchments/report.md)
+- [28 December 2026 · Silence and the transmission of skill](meaning/2026-12-28_silence-and-transmission/report.md)
+- [28 December 2026 · Rules, skill, and intervention](meaning/2026-12-28_rules-and-effects/report.md)
+- [28 December 2026 · Historical doubt and transfer](meaning/2026-12-28_historical-doubt-and-transfer/report.md)

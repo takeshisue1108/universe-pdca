@@ -1,0 +1,35 @@
+{
+  "N": [
+    900,
+    600,
+    500
+  ],
+  "alpha": 0.05,
+  "audit_reps": 2000,
+  "batch": 200,
+  "batches": 15,
+  "cap_batches": 9,
+  "code_sha256": "2bdd929d11f41883e571448de88eecab58c88cdafdcd489a25fa5bdebc45f9c6",
+  "criteria": [
+    "Compare uniform, greedy, hit-then-balance and capped-hit at equal cost and identical grid bounds.",
+    "Check observational equivalence and compare randomized audit sign certification, interval coverage, and cost by world."
+  ],
+  "high_cases": 600,
+  "prior_sha256": "75f0f4102f30afac937543e9919899ddf294a1a69f3e0a88ae43aeb5b6c5e40f",
+  "q_hidden": [
+    0.08,
+    0.025,
+    0.001
+  ],
+  "reps": 1200,
+  "s": [
+    0.62,
+    0.22,
+    0
+  ],
+  "withheld": [
+    30,
+    100,
+    300
+  ]
+}

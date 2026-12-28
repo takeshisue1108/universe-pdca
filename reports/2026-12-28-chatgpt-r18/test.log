@@ -1,0 +1,19 @@
+seed 3432153703772684228 loss truth 0.655 worlds per panel 1400
+registry coverage [0.65, 0.35, 0.08]
+(1000, 'representative') loss MAE/bias/coverage, hidden coverage/unbounded, loss width, hidden MAE 0.015895 0.001013 1.0 1.0 0.0 0.46937 73.55056
+  date adjusted survival MAE 0.034124 0.043943 0.0
+(1000, 'accessible') loss MAE/bias/coverage, hidden coverage/unbounded, loss width, hidden MAE 0.144916 -0.144916 0.996429 0.202143 0.0 0.465523 296.873789
+  date adjusted survival MAE 0.116065 0.085958 0.0
+(4000, 'representative') loss MAE/bias/coverage, hidden coverage/unbounded, loss width, hidden MAE 0.01454 0.000369 1.0 1.0 0.0 0.364717 65.11176
+  date adjusted survival MAE 0.032794 0.043258 0.0
+(4000, 'accessible') loss MAE/bias/coverage, hidden coverage/unbounded, loss width, hidden MAE 0.14504 -0.14504 0.929286 0.004286 0.0 0.408489 297.878031
+  date adjusted survival MAE 0.116023 0.085498 0.0
+registry coverage [0.65, 0.35, 0.025]
+(1000, 'representative') loss MAE/bias/coverage, hidden coverage/unbounded, loss width, hidden MAE 0.025343 0.000828 1.0 1.0 1.0 0.661967 137.286906
+  date adjusted survival MAE 0.033575 0.042732 0.0
+(1000, 'accessible') loss MAE/bias/coverage, hidden coverage/unbounded, loss width, hidden MAE 0.188934 -0.188934 0.905714 0.007857 0.0 0.499047 410.404727
+  date adjusted survival MAE 0.117841 0.086011 0.0
+(4000, 'representative') loss MAE/bias/coverage, hidden coverage/unbounded, loss width, hidden MAE 0.021976 0.001373 1.0 1.0 0.760714 0.611348 118.273757
+  date adjusted survival MAE 0.032343 0.042519 0.0
+(4000, 'accessible') loss MAE/bias/coverage, hidden coverage/unbounded, loss width, hidden MAE 0.188507 -0.188507 0.358571 0.0 0.0 0.43839 410.717305
+  date adjusted survival MAE 0.117215 0.085295 0.0

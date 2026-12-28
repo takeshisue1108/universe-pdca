@@ -1,0 +1,31 @@
+seed, budget, reps, true loss 15737024446917580844 3000 1000 0.655
+panel q, enrichment [0.65, 0.35, 0.08] 0
+uniform width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.3944422 0.0 1.0 0.0161972 5.0 5.0 5.0 1.0 1.0
+adaptive width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.4162592 0.0 1.0 0.0158003 3.809 4.266 6.925 1.0 1.0
+split width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.4079394 0.0 1.0 0.0167449 3.865 4.392 6.743 1.0 1.0
+adaptive paired width difference and 1.96 SE 0.021817046338585912 0.0002220791729825129
+split paired width difference and 1.96 SE 0.013497201648689377 0.0003562296425062612
+panel q, enrichment [0.65, 0.35, 0.025] 0
+uniform width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.4989732 0.0 1.0 0.0251778 5.0 5.0 5.0 1.0 1.0
+adaptive width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.5227825 0.0 1.0 0.0231545 3.038 3.471 8.491 1.0 1.0
+split width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.5160727 0.0 1.0 0.0243535 3.286 3.676 8.038 1.0 1.0
+adaptive paired width difference and 1.96 SE 0.02380923960562366 0.0007483645527835096
+split paired width difference and 1.96 SE 0.017099419421537473 0.0009456092985036081
+panel q, enrichment [0.65, 0.35, 0.001] 0
+uniform width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.6862323 0.373 1.0 0.0779184 5.0 5.0 5.0 1.0 1.0
+adaptive width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.763442 0.062 1.0 0.0735686 1.5 1.69 11.81 1.0 1.0
+split width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.726199 0.206 1.0 0.0775949 2.901 3.113 8.986 1.0 1.0
+adaptive paired width difference and 1.96 SE 0.07720973948848518 0.002046759701030418
+split paired width difference and 1.96 SE 0.03996669902562982 0.0017484010250234429
+panel q, enrichment [0.65, 0.35, 0.025] 0.12
+uniform width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.4786141 0.0 0.0 0.187318 5.0 5.0 5.0 0.0 0.731
+adaptive width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.4966239 0.0 0.0 0.1878262 5.467 6.009 3.524 0.0 0.893
+split width/unbounded/jointcov/MAE/batches by type/hidden cov/loss cov 0.4895541 0.0 0.001 0.1873883 5.424 5.919 3.657 0.001 0.849
+adaptive paired width difference and 1.96 SE 0.01800985783235393 0.00021790085095639528
+split paired width difference and 1.96 SE 0.010940045262235666 0.00036446016330993506
+Brier, withheld 3/16 0.1875
+Brier, disclosed but not updated 5/16 0.3125
+Brier, disclosed policy-aware 3/16 0.1875
+loss withheld no action 1/2 0.5
+loss policy-aware 3/8 0.375
+loss protect all without signal 5/12 0.4166666666666667

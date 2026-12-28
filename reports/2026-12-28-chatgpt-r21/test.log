@@ -1,0 +1,39 @@
+seed 13294085427527952090
+direct cap, triage cap, false-review reserve 1609 2076 111
+reserve for triage by confirm cost [2300, 2524]
+guaranteed triage target at reserve 0.8001393077669532
+q/sensitivity/false match rate 0.001 0.85 0.006
+direct 2 finite/claimed, mean spent 0.697143 1398.1
+triage 2 finite/claimed, mean spent 0.830714 1006.7907
+triage 4 finite/claimed, mean spent 0.837857 995.8743
+unverified 0 finite/claimed, mean spent 1.0 150.715
+q/sensitivity/false match rate 0.003 0.85 0.006
+direct 2 finite/claimed, mean spent 0.982857 630.37
+triage 2 finite/claimed, mean spent 0.996429 412.4264
+triage 4 finite/claimed, mean spent 0.995714 393.5679
+unverified 0 finite/claimed, mean spent 1.0 118.4029
+q/sensitivity/false match rate 0.001 0.4 0.006
+direct 2 finite/claimed, mean spent 0.717143 1394.4857
+triage 2 finite/claimed, mean spent 0.54 1467.4114
+triage 4 finite/claimed, mean spent 0.567857 1431.3007
+unverified 0 finite/claimed, mean spent 1.0 155.8214
+q/sensitivity/false match rate 0 0.85 0.006
+direct 2 finite/claimed, mean spent 0.0 2400.0
+triage 2 finite/claimed, mean spent 0.0 2100.7543
+triage 4 finite/claimed, mean spent 0.0 2126.0886
+unverified 0 finite/claimed, mean spent 1.0 161.3179
+no frame: upper unavailable; this is a structural scenario, not a zero-hit sample
+population benefit and complier benefit -0.04999999999999999 0.18333333333333335
+full encouragement outcome loss, baseline, treatment net 0.39250000000000007 0.475 0.0824999999999999
+encouraged-outcome Brier untreated vs policy-aware 0.2555 0.21024687500000003
+n per type-arm 200 pooled usable 1000 negative sign 0.009 1.96 Monte Carlo SE 0.00585 MAE to population 0.23378
+n per type-arm 200 stratified usable 1000 negative sign 0.599 1.96 Monte Carlo SE 0.03038 MAE to population 0.1724
+n per type-arm 800 pooled usable 1000 negative sign 0.0 1.96 Monte Carlo SE 0.0 MAE to population 0.23494
+n per type-arm 800 stratified usable 1000 negative sign 0.694 1.96 Monte Carlo SE 0.02856 MAE to population 0.08352
+NASA Delta T offset -1400 penumbra margin -0.10046649 TDT h 11.5762 alt sine 0.70816
+NASA Delta T offset 0 penumbra margin -0.06268645 TDT h 11.4024 alt sine 0.77977
+NASA Delta T offset 1400 penumbra margin -0.02306095 TDT h 11.2106 alt sine 0.83844
+NASA Delta T offset 2200 penumbra margin -2.944e-05 TDT h 11.0949 alt sine 0.86491
+NASA Delta T offset 3000 penumbra margin 0.02295722 TDT h 10.976 alt sine 0.88565
+worst checked margin in nominal +/-1400 scan (offset, margin) (1400, -0.023060948878300236)
+local crossing seconds above nominal 2201.0

@@ -1,0 +1,23 @@
+# The scope of temple and reading registers
+
+## D · Humanities use
+
+**Source layer.** In Plato's *Timaeus* 22b–23c the Egyptian priest, in a report attributed to Solon, contrasts repeated destruction and the loss of written learning with records kept in temples. In 23a the priest describes notable events in places known to the record keepers. The speech's claim of preservation is strong within that scope, but it is a speech in a dialogue and gives no audit of remote events. Photius's dedicatory letter to Tarasius presents the *Bibliotheca* as summaries of works read and discussed during his brother's absence. He describes dictating what he could recall, ordering by memory and paying less attention to commonplaces. The register can preserve traces of a work without preserving that work's text. Here we use only the dedicatory letter and do not infer a count of all lost books from its enumeration. [Plato, Jowett translation](https://classics.mit.edu/Plato/timaeus.html) · [Photius, Freese translation, dedication before codex 1](https://www.tertullian.org/fathers/photius_03bibliotheca.htm)
+
+**Reconstruction and analyst layer.** Events and books are different types. The priest's scoped rule sends notable events heard about at the temple to a written record. Photius's read set, entries, and full-text survival remain distinct. The eight readings switch three analyst-added premises: all occurred events lie within the temple's scope, all existing books appear in the list, and an entry entails full-text survival. All readings are consistent in the two-event, two-book model. Silence rules out the candidate event or book only with the relevant coverage premise. An entry rules out lost full text only with the third premise. Neither author supplies the across-source completeness bridge. The earlier *Han shu* preface adds another kind of scope, selection after collection and collation. [Han shu, juan 30](https://ancient-china-books.github.io/hanshu/OEBPS/Text/030.htm)
+
+## C · Four audits
+
+1. **Logic.** Z3 4.13.3 executed 39 checks for interval implications, the date identity, countermodels for unknown capture, and the reading map. Lean and Isabelle were unavailable. The concentration arguments are mathematical assumptions around those interval implications and were not themselves formalized.
+2. **Fidelity.** The texts were inspected in the cited English translations. The priest's source scope and Photius's summary purpose support a comparison of registers, without turning either into a modern sampling frame. Their texts do not tell us actual coverage rates.
+3. **Plausibility.** Gold-standard calibration must reach the stratum in question. Independence, valid matching and stable transport are substantial requirements. An external calibration cohort is itself a design obligation.
+4. **Circularity and excess.** Coverage is supplied by external trials rather than inferred by trusting the same surviving documents. Adding completeness or full-text survival would answer the interpretive questions by premise. The simulation tests those premises only in its stated synthetic world.
+
+Imozuru public v3.1.0 was checked and Gear 2 run. Both scholar searches returned zero and CiNii AppID was unavailable. Web follow-up supplied the primary texts and the Oxford repository description of the medieval unseen-species study. An initial Plato download returned 404, then MIT's text was indexed. The arXiv trail led to Aleshin-Guendel, Sadinle and Wakefield's paper on identifying assumptions, rather than the medieval study. Its abstract stresses that assumptions can give arbitrarily different totals. The method here uses standard inverse weighting and concentration bounds. We make no priority claim and report no empirical medieval counts. [Imozuru](https://github.com/MaryCache/imozuru/blob/main/CHANGELOG.md) · [Identifying assumptions](https://arxiv.org/abs/2101.09304) · [Forgotten Books](https://doi.org/10.1126/science.abl7655)
+
+## B · Breakthrough exploration
+
+**Candidate connecting the two uses.** Record what a search could have reached, even when it found nothing. Photius's dedication makes the selection scope part of the evidence. Plato's contrast makes it possible for a differently placed archive to retain a trace others lose. The model adds the number of attempted registry captures, including misses, from an independent calibration frame. Both the tested bias contrast and the finite-or-unbounded interval follow from this extra measurement. If the frame excludes a kind, the analogue of an unreported work remains possible even with a long, well-calibrated catalogue of other kinds.
+
+
+Full cycle, source notes and reproducible verification: [Round 18](../../reports/2026-12-28-chatgpt-r18/report.md).

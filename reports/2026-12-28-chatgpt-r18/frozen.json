@@ -1,0 +1,41 @@
+{
+  "alpha": 0.05,
+  "criteria": [
+    "Representative calibration has lower loss MAE than accessible calibration in both panels at 1000 trials per type.",
+    "Report simultaneous loss and hidden count interval coverage and unbounded frequency; compare 1000 and 4000 calibration trials.",
+    "Report date-adjusted per-type survival error separately; no finite upper count if a coverage lower bound is zero."
+  ],
+  "date_trials": 200,
+  "enrichment": 0.12,
+  "misdate": [
+    0.15,
+    0.25
+  ],
+  "original": [
+    900,
+    600,
+    500
+  ],
+  "q_trials": [
+    1000,
+    4000
+  ],
+  "registry": [
+    [
+      0.65,
+      0.35,
+      0.08
+    ],
+    [
+      0.65,
+      0.35,
+      0.025
+    ]
+  ],
+  "survival": [
+    0.62,
+    0.22,
+    0.0
+  ],
+  "worlds": 1400
+}

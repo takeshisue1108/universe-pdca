@@ -1,0 +1,56 @@
+{
+  "N": [
+    900,
+    600,
+    500
+  ],
+  "alpha": 0.05,
+  "batch": 200,
+  "batches": 15,
+  "criteria": [
+    "At equal 3000 attempts compare interval width, finite count, coverage and point error in every panel.",
+    "Use alpha spending for reused calibration and independent confirmation for split allocation.",
+    "Keep nontransportable calibration as a stress test. Do not extrapolate to a missing frame."
+  ],
+  "disclosure": {
+    "action_cost": "1/4",
+    "effect": "2/3",
+    "risks": [
+      "1/4",
+      "3/4"
+    ]
+  },
+  "panels": [
+    [
+      0.65,
+      0.35,
+      0.08,
+      0
+    ],
+    [
+      0.65,
+      0.35,
+      0.025,
+      0
+    ],
+    [
+      0.65,
+      0.35,
+      0.001,
+      0
+    ],
+    [
+      0.65,
+      0.35,
+      0.025,
+      0.12
+    ]
+  ],
+  "reps": 1000,
+  "s": [
+    0.62,
+    0.22,
+    0.0
+  ],
+  "study_sha256": "75f0f4102f30afac937543e9919899ddf294a1a69f3e0a88ae43aeb5b6c5e40f"
+}

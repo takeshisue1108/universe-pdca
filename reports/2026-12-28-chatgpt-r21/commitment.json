@@ -1,0 +1,89 @@
+{
+  "budget": 2400,
+  "budget_failure": 0.01,
+  "criteria": [
+    "Compare probability of verified finite upper bound at equal hard cost cap. Contrast unverified hits in q=0.",
+    "Quantify point sign error for pooled versus subgroup-adjusted encouragement. Compare induced-policy forecast scoring.",
+    "Compute NASA penumbral margin over TDT t0 +/- 3h across fixed Delta T offsets."
+  ],
+  "encouragement_n": [
+    200,
+    800
+  ],
+  "encouragement_reps": 1000,
+  "false_ceiling": 0.02,
+  "floor": 0.001,
+  "gold_cost": 2,
+  "nasa": {
+    "dt": 17893.1,
+    "elements": [
+      [
+        -0.032737,
+        0.4905153,
+        -8.8e-06,
+        -5.6e-06
+      ],
+      [
+        -0.07052,
+        -0.1345313,
+        -6.28e-05,
+        1.5e-06
+      ],
+      [
+        11.1672201,
+        -0.014489,
+        -3e-06
+      ],
+      [
+        0.568609,
+        -5.12e-05,
+        -9.9e-06
+      ],
+      [
+        344.986755,
+        15.00316
+      ]
+    ],
+    "latitude": 35.6,
+    "longitude": 116.99,
+    "offsets": [
+      -1400,
+      0,
+      1400,
+      2200,
+      3000
+    ],
+    "t0": 11.0,
+    "tan_f1": 0.0046807
+  },
+  "reps": 1400,
+  "review_costs": [
+    2,
+    4
+  ],
+  "s_floor": 0.8,
+  "scenarios": [
+    [
+      0.001,
+      0.85,
+      0.006
+    ],
+    [
+      0.003,
+      0.85,
+      0.006
+    ],
+    [
+      0.001,
+      0.4,
+      0.006
+    ],
+    [
+      0,
+      0.85,
+      0.006
+    ]
+  ],
+  "sha256": "18a3bcb35e9f98c4dca31c8c882046e0aa2f1fa23ec5bec9311f8bbe83d9bd16",
+  "target": 0.8
+}

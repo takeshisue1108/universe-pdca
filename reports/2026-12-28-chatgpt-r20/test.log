@@ -1,0 +1,35 @@
+seed 17655627266903049946
+zero hit .001 at n=1000,2000,3000 0.36769542477096373 0.13519992539749945 0.04971239399803616 minimum at 5% 2995
+panel 0.08 width, finite, joint coverage, point MAE, rare attempts
+uniform 0.4198653 1.0 1.0 0.0164376 1000.0
+greedy 0.417685 1.0 1.0 0.015908 1385.1666667
+hit 0.4198653 1.0 1.0 0.0164376 1000.0
+capped 0.4198653 1.0 1.0 0.0164376 1000.0
+greedy paired width diff +/- -0.0021803277999988516 0.0002119979548486998
+hit paired width diff +/- 0.0 0.0
+capped paired width diff +/- 0.0 0.0
+panel 0.025 width, finite, joint coverage, point MAE, rare attempts
+uniform 0.529554 1.0 1.0 0.0251723 1000.0
+greedy 0.5221003 1.0 1.0 0.0236114 1686.5
+hit 0.529554 1.0 1.0 0.0251723 1000.0
+capped 0.529554 1.0 1.0 0.0251723 1000.0
+greedy paired width diff +/- -0.007453695824863723 0.0007298248154972387
+hit paired width diff +/- 0.0 0.0
+capped paired width diff +/- 0.0 0.0
+panel 0.001 width, finite, joint coverage, point MAE, rare attempts
+uniform 0.699179 0.6383333 1.0 0.0767968 1000.0
+greedy 0.7591491 0.9258333 1.0 0.0779082 2346.8333333
+hit 0.711568 0.9258333 1.0 0.0677432 1310.6666667
+capped 0.70449 0.8416667 1.0 0.073361 1217.0
+greedy paired width diff +/- 0.05997009952565679 0.0019875724543491026
+hit paired width diff +/- 0.012389000812939904 0.0015080942507322253
+capped paired width diff +/- 0.005311000459932877 0.0005496955096941781
+observational Brier and loss 9/32 3/8
+world A baseline loss 1/2 net benefit 1/8
+withheld 30 audit incremental loss 0.00625 MAE/sign/certified/cover/width/wrong-cert 0.032981 0.998 0.219 0.9995 0.275624 0.0
+withheld 100 audit incremental loss 0.020833333333333332 MAE/sign/certified/cover/width/wrong-cert 0.019722 1.0 0.8005 1.0 0.188822 0.0
+withheld 300 audit incremental loss 0.0625 MAE/sign/certified/cover/width/wrong-cert 0.015432 1.0 0.9845 1.0 0.155478 0.0
+world B baseline loss 5/16 net benefit -1/16
+withheld 30 audit incremental loss -0.003125 MAE/sign/certified/cover/width/wrong-cert 0.035979 0.912 0.015 0.9995 0.300252 0.0
+withheld 100 audit incremental loss -0.010416666666666666 MAE/sign/certified/cover/width/wrong-cert 0.020288 0.9945 0.05 0.9995 0.203454 0.0
+withheld 300 audit incremental loss -0.03125 MAE/sign/certified/cover/width/wrong-cert 0.015493 1.0 0.1475 1.0 0.164067 0.0

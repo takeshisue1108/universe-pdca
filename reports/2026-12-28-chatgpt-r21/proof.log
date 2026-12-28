@@ -1,0 +1,19 @@
+Z3 4.13.3
+two floors unsat
+no capture floor sat
+no sensitivity floor sat
+reserve at cost 2 unsat
+reserve at cost 4 may exceed hard cap sat
+universal treatment worse encouragement better unsat
+local complier estimand unsat
+selective encouragement value unsat
+map 000 refute date sat
+map 001 refute date sat
+map 010 refute date sat
+map 011 refute date sat
+map 100 refute date sat
+map 101 refute date sat
+map 110 refute date sat
+map 111 refute date unsat
+uncertainty tag permits a true date sat
+uncertainty tag permits a false date sat
