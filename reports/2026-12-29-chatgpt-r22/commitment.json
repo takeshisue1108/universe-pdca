@@ -1,0 +1,50 @@
+{
+  "cheap_look_alpha": 0.01,
+  "direct_n": 200,
+  "encourage_n": 600,
+  "f": 0.002,
+  "f_actual": [
+    0.002,
+    0.002,
+    0.002,
+    0.01
+  ],
+  "first_stage_min": 0.07,
+  "first_stage_tail": 0.025,
+  "gold_look_alpha": 0.013333333333333334,
+  "historical_candidates": [
+    "1752-09-14",
+    "1752-09-25"
+  ],
+  "known_matches": 30,
+  "looks": [
+    800,
+    1600,
+    2400
+  ],
+  "metrics": [
+    "all-look coverage",
+    "stopped coverage",
+    "terminal finite upper",
+    "median finite upper / true N",
+    "mean resource cost",
+    "prediction sign and declaration",
+    "Brier by policy"
+  ],
+  "min_ratio": 0.25,
+  "negative_labels": 6000,
+  "pilot": 600,
+  "pilot_alpha": 0.01,
+  "positive_labels": 800,
+  "q": [
+    0.001,
+    0.01,
+    0.03,
+    0.01
+  ],
+  "reps": 4000,
+  "s": 0.85,
+  "seed": 2212290410,
+  "sf_alpha": 0.01,
+  "sha256": "6fa57a982e560b03549980d1fac854fe796c58e3675143e0ae145365546a76dc"
+}

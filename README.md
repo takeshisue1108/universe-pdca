@@ -8,7 +8,8 @@ Our ultimate goal is for all consciousness in the universe to understand its ent
 
 - Follow a Plan–Do–Check–Act cycle and actively seek new breakthroughs.
 - Consult primary sources and formalize philosophical arguments separately from scientific models.
-- Use proof assistants such as Lean 4 and reproducible numerical experiments to verify claims.
+- Use proof assistants and reproducible numerical experiments selectively; previously verified code remains available.
+- From 29 December 2026, prioritize understanding the guiding questions through short primary-source lectures and clear distinctions between evidence, experience and interpretation.
 - Distinguish reconstruction of the past, prediction of the future, subjective experience, and intention.
 - Turn analyses of impossibility into practical designs for better observations, records, and computation.
 
@@ -34,6 +35,12 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
 - [28 December 2026 · Four cycles: calibration, adaptive audits, forecast feedback and verified matches](reports/2026-12-28-chatgpt/report.md)
 
+- [29 December 2026 · Calibrated counts, documentary dates, and a new lecture series](reports/2026-12-29-chatgpt/report.md)
+
+## Lectures
+
+- [29 December 2026 · Lecture 1: Who benefits from progress?](lectures/2026-12-29/lecture-01.md) ([Japanese](lectures/2026-12-29/lecture-01.ja.md))
+
 ## Meaning
 
 Matter is not the whole history of the universe. [`meaning/`](meaning/) holds studies of how people have understood the world and their relationships, including gifts, injuries and debts, cosmological interpretations, historical evidence and textual transmission.
@@ -53,3 +60,6 @@ Matter is not the whole history of the universe. [`meaning/`](meaning/) holds st
 - [28 December 2026 · Silence and the transmission of skill](meaning/2026-12-28_silence-and-transmission/report.md)
 - [28 December 2026 · Rules, skill, and intervention](meaning/2026-12-28_rules-and-effects/report.md)
 - [28 December 2026 · Historical doubt and transfer](meaning/2026-12-28_historical-doubt-and-transfer/report.md)
+
+- [29 December 2026 · Calendar rules and documentary practice](meaning/2026-12-29_calendar-rules-and-records/report.md)
+- [29 December 2026 · Testimony, commemoration, and subjective experience](meaning/2026-12-29_testimony-and-commemoration/report.md)

@@ -1,0 +1,17 @@
+Z3 4.13.3
+transported calibration implies envelope unsat
+changed target f can violate envelope sat
+same flag rate in incompatible latent capture worlds sat
+rate floor implies total upper endpoint unsat
+same frame-free record count allows large total sat
+policy gain and universal gain opposite unsat
+masked date 000 rejects rival sat
+masked date 001 rejects rival sat
+masked date 010 rejects rival sat
+masked date 011 rejects rival unsat
+masked date 100 rejects rival unsat
+masked date 101 rejects rival unsat
+masked date 110 rejects rival unsat
+masked date 111 rejects rival unsat
+elapsed time survives the jump in labels sat
+reading that all protected obligations advance is inconsistent with proviso unsat

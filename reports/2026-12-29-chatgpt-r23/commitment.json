@@ -1,0 +1,102 @@
+{
+  "cost": 6000,
+  "effect_sign_gate": 0.07,
+  "fixtures": [
+    [
+      0.001,
+      0.85,
+      0.002
+    ],
+    [
+      0.01,
+      0.85,
+      0.002
+    ],
+    [
+      0.03,
+      0.85,
+      0.002
+    ],
+    [
+      0.01,
+      0.45,
+      0.002
+    ],
+    [
+      0.01,
+      0.85,
+      0.012
+    ],
+    [
+      0.01,
+      0.45,
+      0.012
+    ]
+  ],
+  "flag_audits": 800,
+  "independent_fields": [
+    "monument (day/month/year)",
+    "death-note weekday"
+  ],
+  "inscription_year": 1726,
+  "masked_year_range": [
+    1723,
+    1730
+  ],
+  "month_day": [
+    3,
+    20
+  ],
+  "panel_sizes": [
+    [
+      300,
+      600
+    ],
+    [
+      150,
+      850
+    ]
+  ],
+  "policy": {
+    "direct": [
+      [
+        200,
+        1
+      ],
+      [
+        200,
+        1
+      ]
+    ],
+    "indirect": [
+      [
+        600,
+        0.8
+      ],
+      [
+        600,
+        0.1
+      ]
+    ],
+    "mixed": [
+      [
+        450,
+        0.8
+      ],
+      [
+        250,
+        1
+      ]
+    ]
+  },
+  "reps": 6000,
+  "seed": 2312291010,
+  "sha256": "55281525307f2972b31ee5809edd4071c941e1e09361b6f8c51b05679ed3c4d4",
+  "targets": [
+    "marginal interval coverage",
+    "finite probability",
+    "conditional relative width",
+    "forecast effect coverage, sign and population treatment regret",
+    "surviving dates"
+  ]
+}

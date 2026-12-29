@@ -1,0 +1,17 @@
+Z3 4.13.3
+convex lower envelope unsat
+convex upper envelope unsat
+omitting unflagged prevalence can hide missed matches sat
+high stratum encourages, low harms under direct assignment unsat
+two tolerated 60-day residues alias at separation 59 sat
+weekday cannot separate exact multiple of seven unsat
+inscription 0, weekday 0, same event 0 sat
+inscription 0, weekday 0, same event 1 sat
+inscription 0, weekday 1, same event 0 sat
+inscription 0, weekday 1, same event 1 sat
+inscription 1, weekday 0, same event 0 sat
+inscription 1, weekday 0, same event 1 sat
+inscription 1, weekday 1, same event 0 sat
+inscription 1, weekday 1, same event 1 unsat
+no outward signs, pain still possible sat
+no outward signs, absence of pain also possible sat

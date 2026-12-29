@@ -1,0 +1,19 @@
+{
+  "f_source": 0.002,
+  "f_target": 0.01,
+  "failure_budget": 0.05,
+  "metrics": [
+    "final coverage",
+    "finite upper probability",
+    "median upper ratio"
+  ],
+  "output_n": 2400,
+  "pilot_n": 600,
+  "positive_labels": 800,
+  "q": 0.01,
+  "reps": 4000,
+  "s": 0.85,
+  "seed": 404224,
+  "source_labels": 6000,
+  "target_labels": 600
+}

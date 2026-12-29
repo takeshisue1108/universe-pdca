@@ -1,0 +1,47 @@
+capture 0.001 0.85 0.002
+gold coverage 0.9803 finite 0.7842 median rel width 5.9834
+class-panel 300+600 coverage 0.9998 finite 0.0000 median rel width inf
+class-panel 150+850 coverage 0.9998 finite 0.0000 median rel width inf
+flag-stratified target audit coverage 0.9998 finite 0.9208 median rel width 42.2928
+capture 0.01 0.85 0.002
+gold coverage 0.9597 finite 1.0000 median rel width 1.1751
+class-panel 300+600 coverage 0.9998 finite 0.0220 median rel width 12.9735
+class-panel 150+850 coverage 0.9995 finite 0.1088 median rel width 7.8065
+flag-stratified target audit coverage 1.0000 finite 1.0000 median rel width 2.2528
+capture 0.03 0.85 0.002
+gold coverage 0.9518 finite 1.0000 median rel width 0.6147
+class-panel 300+600 coverage 0.9995 finite 0.9513 median rel width 2.4650
+class-panel 150+850 coverage 0.9993 finite 0.9893 median rel width 2.0565
+flag-stratified target audit coverage 1.0000 finite 1.0000 median rel width 1.0970
+capture 0.01 0.45 0.002
+gold coverage 0.9647 finite 1.0000 median rel width 1.1751
+class-panel 300+600 coverage 1.0000 finite 0.0000 median rel width inf
+class-panel 150+850 coverage 1.0000 finite 0.0022 median rel width 5.0477
+flag-stratified target audit coverage 1.0000 finite 1.0000 median rel width 3.4613
+capture 0.01 0.85 0.012
+gold coverage 0.9628 finite 1.0000 median rel width 1.1751
+class-panel 300+600 coverage 0.9995 finite 0.0147 median rel width 3.7879
+class-panel 150+850 coverage 0.9995 finite 0.0262 median rel width 5.5981
+flag-stratified target audit coverage 1.0000 finite 1.0000 median rel width 2.2058
+capture 0.01 0.45 0.012
+gold coverage 0.9627 finite 1.0000 median rel width 1.1751
+class-panel 300+600 coverage 0.9993 finite 0.0023 median rel width 3.6692
+class-panel 150+850 coverage 0.9997 finite 0.0030 median rel width 8.0567
+flag-stratified target audit coverage 0.9997 finite 1.0000 median rel width 3.3117
+unframed: N unavailable
+r22 pilot-only coverage 0.9952 finite 0.9977 median rel width 3.5064
+r22 source lower improved 0.97583 any endpoint changed 1.0
+source coverage 0.5192 finite 0.9957 median rel width 0.6029
+r22 target lower improved 0.0035 any endpoint changed 0.36283
+target coverage 0.9952 finite 0.9977 median rel width 3.5064
+direct coverage 1.00000 width 0.34379 gate 1.00000 sign+gate 0.93900
+direct regret interval 0.0111458 point 0.0000000
+indirect coverage 1.00000 width 1.06428 gate 0.52567 sign+gate 0.35050
+indirect regret interval 0.0000417 point 0.0048708
+mixed coverage 1.00000 width 0.32348 gate 1.00000 sign+gate 0.96333
+mixed regret interval 0.0013125 point 0.0000000
+Brier encouraged targets: correct policy .210246875, untreated scores .2555
+date mask: inscription present False weekday present False ['1723-03-20', '1723-03-31', '1724-03-20', '1724-03-31', '1725-03-20', '1725-03-31', '1726-03-20', '1726-03-31', '1727-03-20', '1727-03-31', '1728-03-20', '1728-03-31', '1729-03-20', '1729-03-31', '1730-03-20', '1730-03-31']
+date mask: inscription present False weekday present True ['1724-03-20', '1727-03-31', '1730-03-20']
+date mask: inscription present True weekday present False ['1726-03-20', '1726-03-31', '1727-03-20', '1727-03-31']
+date mask: inscription present True weekday present True ['1727-03-31']
