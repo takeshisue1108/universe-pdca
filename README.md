@@ -37,9 +37,13 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
 - [29 December 2026 · Calibrated counts, documentary dates, and a new lecture series](reports/2026-12-29-chatgpt/report.md)
 
+- [30 December 2026 · The past’s claim on the present](reports/2026-12-30-chatgpt/report.md)
+
 ## Lectures
 
 - [29 December 2026 · Lecture 1: Who benefits from progress?](lectures/2026-12-29/lecture-01.md) ([Japanese](lectures/2026-12-29/lecture-01.ja.md))
+
+- [30 December 2026 · Lecture 2: What does the past ask of us?](lectures/2026-12-30/lecture-02.md) ([Japanese](lectures/2026-12-30/lecture-02.ja.md))
 
 ## Meaning
 
