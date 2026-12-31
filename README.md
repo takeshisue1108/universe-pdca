@@ -39,11 +39,15 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
 - [30 December 2026 · The past’s claim on the present](reports/2026-12-30-chatgpt/report.md)
 
+- [31 December 2026 · Memory in a moment of danger](reports/2026-12-31-chatgpt/report.md)
+
 ## Lectures
 
 - [29 December 2026 · Lecture 1: Who benefits from progress?](lectures/2026-12-29/lecture-01.md) ([Japanese](lectures/2026-12-29/lecture-01.ja.md))
 
 - [30 December 2026 · Lecture 2: What does the past ask of us?](lectures/2026-12-30/lecture-02.md) ([Japanese](lectures/2026-12-30/lecture-02.ja.md))
+
+- [31 December 2026 · Lecture 3: How a moment of danger changes what we see in the past](lectures/2026-12-31/lecture-03.md) ([Japanese](lectures/2026-12-31/lecture-03.ja.md))
 
 ## Meaning
 
