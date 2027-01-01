@@ -41,6 +41,8 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 
 - [31 December 2026 · Memory in a moment of danger](reports/2026-12-31-chatgpt/report.md)
 
+- [1 January 2027 · Reading old records with new observations](reports/2027-01-01-chatgpt/report.md)
+
 ## Lectures
 
 - [29 December 2026 · Lecture 1: Who benefits from progress?](lectures/2026-12-29/lecture-01.md) ([Japanese](lectures/2026-12-29/lecture-01.ja.md))
@@ -48,6 +50,8 @@ This is exploratory, AI-assisted research, not peer-reviewed scholarship.
 - [30 December 2026 · Lecture 2: What does the past ask of us?](lectures/2026-12-30/lecture-02.md) ([Japanese](lectures/2026-12-30/lecture-02.ja.md))
 
 - [31 December 2026 · Lecture 3: How a moment of danger changes what we see in the past](lectures/2026-12-31/lecture-03.md) ([Japanese](lectures/2026-12-31/lecture-03.ja.md))
+
+- [1 January 2027 · Lecture 4: Reading old records with new observations](lectures/2027-01-01/lecture-04.md) ([Japanese](lectures/2027-01-01/lecture-04.ja.md))
 
 ## Meaning
 
